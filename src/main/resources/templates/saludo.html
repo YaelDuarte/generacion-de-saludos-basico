@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Saludo</title>
+</head>
+<body>
+	<h1 th:text="${mensaje}"></h1>
+	<form action="/principal/saludo" method="get">
+	    <input type="text" name="nombre">
+	    <button type="submit">Saludar</button>
+	</form>
+
+</body>
+</html>
